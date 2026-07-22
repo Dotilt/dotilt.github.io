@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name — Software Developer</title>
+    
+    <!-- Scenario 2: Auto-redirect from GitHub Pages to your custom is-a.dev domain -->
+    <script>
+        if (window.location.hostname.endsWith('github.io')) {
+            window.location.replace('https://yourname.is-a.dev' + window.location.pathname + window.location.search);
+        }
+    </script>
+
+    <!-- SEO Canonical Tag -->
+    <link rel="canonical" href="https://yourname.is-a.dev/">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-mono antialiased min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-black">
+
+    <!-- Header / Nav -->
+    <header class="max-w-2xl w-full mx-auto px-6 py-8 flex justify-between items-center">
+        <span class="text-emerald-400 font-bold tracking-tight">~/portfolio</span>
+        <div class="flex gap-4 text-sm text-zinc-400">
+            <a href="#projects" class="hover:text-emerald-400 transition-colors">projects</a>
+            <a href="#skills" class="hover:text-emerald-400 transition-colors">skills</a>
+            <a href="#contact" class="hover:text-emerald-400 transition-colors">contact</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-2xl w-full mx-auto px-6 space-y-12 my-auto">
+        
+        <!-- Hero Section -->
+        <section class="space-y-4">
+            <h1 class="text-3xl font-bold tracking-tight text-white">Hi, I'm [Your Name]</h1>
+            <p class="text-zinc-400 leading-relaxed">
+                Software developer focused on building efficient systems, low-level performance, and distributed applications. I turn complex logic into clean, scalable code.
+            </p>
+            <div class="flex gap-3 pt-2">
+                <a href="https://github.com/yourusername" target="_blank" class="px-4 py-2 text-xs font-semibold bg-zinc-900 border border-zinc-800 rounded hover:border-emerald-500 transition-all text-zinc-300">GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="px-4 py-2 text-xs font-semibold bg-zinc-900 border border-zinc-800 rounded hover:border-emerald-500 transition-all text-zinc-300">LinkedIn</a>
+            </div>
+        </section>
+
+        <hr class="border-zinc-900">
+
+        <!-- Projects Section -->
+        <section id="projects" class="space-y-6">
+            <h2 class="text-sm font-semibold tracking-wider text-emerald-400 uppercase">// Featured Projects</h2>
+            
+            <div class="grid gap-4">
+                <!-- Project Item 1 -->
+                <div class="p-4 rounded-lg bg-zinc-900/50 border border-zinc-900 hover:border-zinc-700 transition-all space-y-2">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-white text-sm">Parallel Image Processing Pipeline</h3>
+                        <span class="text-xs text-emerald-400 bg-emerald-950/50 px-2 py-0.5 rounded border border-emerald-900/50">C / CUDA</span>
+                    </div>
+                    <p class="text-xs text-zinc-400">
+                        Evaluated exact computational performance metrics and pixel accuracy comparisons across hardware architectures.
+                    </p>
+                </div>
+
+                <!-- Project Item 2 -->
+                <div class="p-4 rounded-lg bg-zinc-900/50 border border-zinc-900 hover:border-zinc-700 transition-all space-y-2">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-white text-sm">Distributed Task Scheduler</h3>
+                        <span class="text-xs text-emerald-400 bg-emerald-950/50 px-2 py-0.5 rounded border border-emerald-900/50">Python / MPI</span>
+                    </div>
+                    <p class="text-xs text-zinc-400">
+                        Lightweight orchestration tool designed to manage parallel job queues efficiently across multi-node setups.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="space-y-4">
+            <h2 class="text-sm font-semibold tracking-wider text-emerald-400 uppercase">// Tech Stack</h2>
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">C / C++</span>
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">Python</span>
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">CUDA / OpenCL</span>
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">MPI</span>
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">PySpark</span>
+                <span class="px-2.5 py-1 bg-zinc-900 border border-zinc-800 rounded text-zinc-300">Linux / Shell</span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="space-y-4">
+            <h2 class="text-sm font-semibold tracking-wider text-emerald-400 uppercase">// Contact</h2>
+            <p class="text-xs text-zinc-400">
+                Want to connect or discuss code? Drop me an email at <a href="mailto:your.email@example.com" class="text-emerald-400 underline">your.email@example.com</a>.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-2xl w-full mx-auto px-6 py-8 text-xs text-zinc-600 flex justify-between border-t border-zinc-900 mt-12">
+        <span>© 2026 [Your Name]</span>
+        <span>Hosted on GitHub Pages</span>
+    </footer>
+
+</body>
+</html>
